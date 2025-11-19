@@ -1,0 +1,68 @@
+# Development Dependencies for Fake Review Detection API
+# Install with: pip install -r requirements-dev.txt
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+httpx==0.26.0                   # For testing FastAPI endpoints
+faker==22.0.0                   # For generating test data
+
+# Code Quality & Linting
+black==23.12.1                  # Code formatter
+flake8==7.0.0                   # Linting
+flake8-docstrings==1.7.0        # Docstring linting
+flake8-bugbear==23.12.2         # Additional bug checks
+isort==5.13.2                   # Import sorting
+pylint==3.0.3                   # Advanced linting
+
+# Type Checking
+mypy==1.8.0                     # Static type checker
+types-requests==2.31.0.20240106
+types-python-jose==3.3.4.8
+
+# Security
+bandit==1.7.6                   # Security linter
+safety==2.3.5                   # Dependency vulnerability scanner
+
+# Documentation
+sphinx==7.2.6                   # Documentation generator
+sphinx-rtd-theme==2.0.0         # Read the Docs theme
+sphinx-autodoc-typehints==1.25.2
+
+# Development Tools
+ipython==8.19.0                 # Enhanced Python shell
+ipdb==0.13.13                   # Debugger
+watchdog==3.0.0                 # File system monitoring
+python-dotenv==1.0.0            # Environment variables (included in main requirements)
+
+# Pre-commit Hooks
+pre-commit==3.6.0               # Git pre-commit hooks
+
+# Performance & Monitoring
+memory-profiler==0.61.0         # Memory profiling
+py-spy==0.3.14                  # Sampling profiler
+locust==2.20.0                  # Load testing
+
+# Database Tools
+sqlalchemy-utils==0.41.1        # SQLAlchemy utilities
+
+# API Documentation & Testing
+pydantic[email]==2.5.3          # Enhanced Pydantic with email validation
+openapi-spec-validator==0.7.1   # OpenAPI spec validation
+
+# Jupyter for experimentation (optional)
+jupyter==1.0.0
+notebook==7.0.6
+jupyterlab==4.0.10
+
+# USAGE INSTRUCTIONS:
+# 1. Install main dependencies first: pip install -r requirements.txt
+# 2. Install dev dependencies: pip install -r requirements-dev.txt
+# 3. Setup pre-commit hooks: pre-commit install
+# 4. Run formatting: black app/ tests/
+# 5. Run linting: flake8 app/ tests/
+# 6. Run type checking: mypy app/
+# 7. Run tests: pytest tests/ --cov=app
+

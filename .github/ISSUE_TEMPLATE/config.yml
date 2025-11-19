@@ -1,0 +1,12 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Discussion Forum
+    url: https://github.com/yourusername/Sentimental-Analysis-Fake-Review-Detection/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 📚 Documentation
+    url: https://github.com/yourusername/Sentimental-Analysis-Fake-Review-Detection/blob/main/README.md
+    about: Read the comprehensive documentation
+  - name: 🔐 Security Issues
+    url: https://github.com/yourusername/Sentimental-Analysis-Fake-Review-Detection/security/advisories/new
+    about: Report security vulnerabilities privately
+
